@@ -2,8 +2,8 @@ const DEFAULT_PROFILE = {
   name: "Adarsh Sinha",
   email: "adarshsiinha@gmail.com",
   photo: "",
-  phone: "+918809494526",
-  socials: {LinkedIn:"https://www.linkedin.com/in/adarsh-siinhaa/",Instagram:"https://www.instagram.com/adarsh_siinha/",WhatsApp:"https://wa.me/918809494526",GitHub:"",YouTube:""},
+  phone: "+918809497526",
+  socials: {LinkedIn:"https://www.linkedin.com/in/adarsh-siinhaa/",Instagram:"https://www.instagram.com/adarsh_siinha/",WhatsApp:"https://wa.me/918809497526",GitHub:"",YouTube:""},
   education: [
     {title:"Master of Arts in English Literature",institution:"Magadh University, Bodh Gaya",status:"Pursuing"},
     {title:"Bachelor of Arts in English Literature",institution:"Magadh University, Bodh Gaya",status:"Completed · 2025"},
