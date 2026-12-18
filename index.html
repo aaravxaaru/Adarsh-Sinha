@@ -1,146 +1,1301 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#111210">
 
-    <title>Profile Editor | Adarsh Sinha</title>
+    <meta name="description"
+          content="Adarsh Sinha, English Literature student, writer and multidisciplinary learner from Gaya Ji, Bihar, India.">
+
+    <meta name="author" content="Adarsh Sinha">
+
+    <meta name="keywords"
+          content="Adarsh Sinha, English Literature, Philosophy, Education, Technology, Research, Writer, Daag">
+
+    <meta property="og:title"
+          content="Adarsh Sinha – Personal & Academic Portfolio">
+
+    <meta property="og:description"
+          content="English Literature | Philosophy | Education | Technology">
+
+    <meta property="og:type" content="website">
+
+    <title>Adarsh Sinha – Personal & Academic Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 
     <script src="profile.js" defer></script>
-    <script src="editor.js" defer></script>
-
-    <style>
-        .editor-heading {
-            font-size: clamp(36px, 6vw, 64px);
-            line-height: 1.2;
-            margin-bottom: 20px;
-        }
-
-        .editor-description {
-            color: #b4b4a9;
-            max-width: 650px;
-            margin-bottom: 35px;
-        }
-
-        .editor fieldset {
-            background: #191a17;
-            border: 1px solid #453c2b;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 28px;
-        }
-
-        .editor legend {
-            color: #cdb17c;
-            font-size: 18px;
-            padding: 0 12px;
-        }
-
-        .editor input,
-        .editor textarea {
-            border-radius: 5px;
-            transition: border-color 0.3s ease;
-        }
-
-        .editor input:focus,
-        .editor textarea:focus {
-            border-color: #cdb17c;
-        }
-
-        .editor .actions {
-            border-top: 1px solid #453c2b;
-            padding: 18px;
-            background: #111210;
-            gap: 12px;
-        }
-
-        #status {
-            color: #cdb17c;
-            margin-top: 18px;
-        }
-
-        .editor-footer {
-            text-align: center;
-            margin-top: 45px;
-            font-size: 14px;
-            color: #aaa;
-        }
-
-        @media (max-width: 600px) {
-            .editor .actions {
-                position: static;
-                flex-direction: column;
-            }
-
-            .editor .btn {
-                width: 100%;
-            }
-        }
-    </style>
+    <script src="app.js" defer></script>
 </head>
 
-<body>
+<body id="top">
 
-    <main class="wrap editor">
+    <a class="skip" href="#main">
+        Skip to content
+    </a>
 
-        <p class="eyebrow">
-            Adarsh Sinha
-        </p>
+    <!-- HEADER -->
 
-        <h1 class="editor-heading">
-            Portfolio <em>Editor</em>
-        </h1>
+    <header>
+        <div class="wrap nav">
 
-        <p class="editor-description">
-            Manage your academic profile, education,
-            skills, projects and contact information.
-            Changes are saved locally for preview.
-        </p>
+            <a class="brand"
+               href="#top"
+               aria-label="Adarsh Sinha home">
 
-        <form id="editor">
+                <span class="monogram">AS</span>
 
-            <div id="fields"></div>
+                <span>
+                    Adarsh Sinha
+                    <small>PERSONAL & ACADEMIC PORTFOLIO</small>
+                </span>
 
-            <div class="actions">
+            </a>
 
-                <button type="submit"
-                        class="btn primary">
-                    Save &amp; Preview
-                </button>
+            <button id="menu"
+                    class="menu"
+                    aria-expanded="false"
+                    aria-controls="nav">
+                Menu
+            </button>
 
-                <button type="button"
-                        class="btn outline"
-                        id="export">
-                    Export Profile
-                </button>
+            <nav id="nav" aria-label="Main navigation">
 
-                <button type="button"
-                        class="btn plain"
-                        id="reset">
-                    Reset Changes
-                </button>
+                <a href="#about">About</a>
 
-                <a class="btn plain"
-                   href="index.html">
-                    View Portfolio
+                <a href="#education">Education</a>
+
+                <a href="#interests">Interests</a>
+
+                <a href="#skills">Skills</a>
+
+                <a href="#writing">Writing</a>
+
+                <a href="#reflections">Reflections</a>
+
+                <a href="#goals">Goals</a>
+
+                <a class="nav-contact" href="#contact">
+                    Contact
                 </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="wrap hero-grid">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+                        Aspiring Academic & Multidisciplinary Learner
+                    </p>
+
+                    <h1>
+                        ADARSH<br>
+                        <em>SINHA</em>
+                    </h1>
+
+                    <p class="headline">
+                        English Literature | Philosophy |
+                        Education | Technology
+                    </p>
+
+                    <p class="hero-quote">
+                        “Exploring Literature, Questioning Ideas,
+                        Understanding the World.”
+                    </p>
+
+                    <p class="intro">
+
+                        I am a student of English Literature,
+                        a writer and a lifelong learner from
+                        Gaya Ji, Bihar, India.
+
+                        My curiosity extends from literature
+                        and philosophy to society, law, research
+                        and the mysteries of the universe.
+
+                    </p>
+
+                    <div class="actions">
+
+                        <a class="btn primary"
+                           href="#education">
+                            Explore My Journey
+                        </a>
+
+                        <a class="btn outline"
+                           href="#writing">
+                            Explore My Writing
+                        </a>
+
+                        <a class="btn outline"
+                           href="#projects">
+                            View My Projects
+                        </a>
+
+                        <a class="btn outline"
+                           href="assets/Adarsh_Sinha_CV.pdf"
+                           download>
+                            Download CV
+                        </a>
+
+                        <a class="btn plain"
+                           href="#contact">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="portrait" id="portrait">
+
+                    <div class="portrait-top">
+
+                        <span>GAYA JI, BIHAR, INDIA</span>
+
+                        <span>AS</span>
+
+                    </div>
+
+                    <div class="portrait-mark"
+                         id="portrait-placeholder"
+                         aria-hidden="true">
+
+                        <i></i>
+
+                        <strong>AS</strong>
+
+                    </div>
+
+                    <img id="photo"
+                         alt="Professional portrait of Adarsh Sinha"
+                         hidden>
+
+                    <div class="portrait-bottom">
+
+                        <span>
+                            Curious Mind.<br>
+                            Independent Thinker.<br>
+                            Lifelong Learner.
+                        </span>
+
+                        <small id="photo-note" hidden></small>
+
+                    </div>
+
+                </div>
 
             </div>
 
-        </form>
+        </section>
 
-        <p id="status" role="status"></p>
+        <!-- PERSONAL INFORMATION -->
 
-        <footer class="editor-footer">
-            © 2026 Adarsh Sinha. All Rights Reserved.
-        </footer>
+        <div class="facts">
+
+            <div class="wrap facts-grid">
+
+                <div>
+                    <small>Academic Institution</small>
+                    <strong>Magadh University</strong>
+                </div>
+
+                <div>
+                    <small>Primary Discipline</small>
+                    <strong>English Literature</strong>
+                </div>
+
+                <div>
+                    <small>Languages</small>
+                    <strong>
+                        Hindi · English · Spanish (Learning)
+                    </strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ABOUT ME -->
+
+        <section class="section" id="about">
+
+            <div class="wrap split">
+
+                <div>
+
+                    <p class="eyebrow">About Me</p>
+
+                    <h2>
+                        A curious mind,<br>
+                        <em>an open book.</em>
+                    </h2>
+
+                </div>
+
+                <div>
+
+                    <p class="lead">
+
+                        I am Adarsh Sinha, an English Literature
+                        enthusiast with a deep interest in
+                        philosophy, human existence, society,
+                        education and intellectual exploration.
+
+                    </p>
+
+                    <p>
+
+                        My academic background has introduced
+                        me to literary criticism, philosophical
+                        traditions, diverse cultures and different
+                        perspectives on human life.
+
+                        I am naturally introverted and enjoy
+                        examining ideas, asking questions and
+                        learning independently.
+
+                    </p>
+
+                    <p>
+
+                        Beyond literature, I enjoy exploring
+                        technology, programming, law, psychology
+                        and interdisciplinary knowledge.
+
+                        I find intellectual satisfaction in
+                        discovering how different disciplines
+                        connect with one another.
+
+                    </p>
+
+                    <p>
+
+                        I believe education should develop
+                        the ability to think independently,
+                        question established ideas and understand
+                        the world beyond textbooks.
+
+                    </p>
+
+                    <p>
+
+                        My ambition is to grow as an educator,
+                        researcher, writer and independent thinker.
+
+                        I have also completed a novella,
+                        <em>Daag</em>, exploring the struggles
+                        of women and the social consequences
+                        of patriarchy.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section class="section alternate" id="education">
+
+            <div class="wrap split">
+
+                <div>
+
+                    <p class="eyebrow">Education</p>
+
+                    <h2>
+                        My academic<br>
+                        <em>journey.</em>
+                    </h2>
+
+                    <p>
+                        A continuing exploration of language,
+                        literature, education and critical thought.
+                    </p>
+
+                </div>
+
+                <div id="timeline" class="timeline"></div>
+
+            </div>
+
+        </section>
+
+        <!-- INTELLECTUAL INTERESTS -->
+
+        <section class="section" id="interests">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Areas of Interest
+                        </p>
+
+                        <h2>
+                            Beyond a single
+                            <em>discipline.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Disciplines and perspectives that inspire
+                        my reading, curiosity and intellectual growth.
+                    </p>
+
+                </div>
+
+                <div class="interest-grid">
+
+                    <article>
+                        <span class="symbol">Aa</span>
+                        <h3>English Literature</h3>
+                        <p>
+                            Literary criticism, poetry, drama,
+                            fiction and literary traditions.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">Φ</span>
+                        <h3>Western Philosophy</h3>
+                        <p>
+                            Ethics, existentialism, absurdism
+                            and independent thought.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">◉</span>
+                        <h3>Indian Philosophy</h3>
+                        <p>
+                            Indian philosophical traditions,
+                            consciousness and knowledge.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">◇</span>
+                        <h3>Greek Mythology</h3>
+                        <p>
+                            Ancient myths, tragedy, symbolism
+                            and cultural imagination.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">Ψ</span>
+                        <h3>Psychology</h3>
+                        <p>
+                            Human behaviour, emotions,
+                            consciousness and the mind.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">§</span>
+                        <h3>Political Philosophy</h3>
+                        <p>
+                            Democracy, political power,
+                            justice and governance.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">¶</span>
+                        <h3>Indian Literature</h3>
+                        <p>
+                            Indian literary traditions,
+                            Dalit literature and social experiences.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">≈</span>
+                        <h3>Gender Studies</h3>
+                        <p>
+                            Gender inequality, feminism,
+                            patriarchy and women's experiences.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">✧</span>
+                        <h3>Education and Research</h3>
+                        <p>
+                            Teaching, academic inquiry
+                            and intellectual development.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">⚖</span>
+                        <h3>Law and Society</h3>
+                        <p>
+                            Human rights, social justice,
+                            legal institutions and equality.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">⌘</span>
+                        <h3>Technology</h3>
+                        <p>
+                            Programming, artificial intelligence
+                            and technological innovation.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span class="symbol">◷</span>
+                        <h3>History</h3>
+                        <p>
+                            Historical personalities,
+                            political movements and civilisations.
+                        </p>
+                    </article>
+
+                </div>
+
+                <!-- FAVOURITE AUTHORS -->
+
+                <div class="reading-list">
+
+                    <div>
+
+                        <h3>Literary Voices</h3>
+
+                        <p>
+                            William Shakespeare ·
+                            John Keats ·
+                            John Donne ·
+                            T. S. Eliot ·
+                            Samuel Beckett ·
+                            Virginia Woolf ·
+                            Sylvia Plath ·
+                            Kamala Das ·
+                            Bama ·
+                            Amitav Ghosh ·
+                            George Orwell ·
+                            Franz Kafka ·
+                            Fyodor Dostoevsky ·
+                            Munshi Premchand ·
+                            Robert Frost
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Thinkers I Explore</h3>
+
+                        <p>
+                            Socrates ·
+                            Plato ·
+                            Aristotle ·
+                            Friedrich Nietzsche ·
+                            Albert Camus ·
+                            Diogenes ·
+                            Immanuel Kant ·
+                            Sigmund Freud ·
+                            Niccolò Machiavelli
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- OTHER INTERESTS -->
+
+                <div class="reading-list additional-interests">
+
+                    <div>
+
+                        <h3>History & Political Thought</h3>
+
+                        <p>
+                            I am interested in the historical
+                            study of Subhas Chandra Bose,
+                            Karl Marx, Che Guevara and Adolf Hitler,
+                            including political movements,
+                            revolutionary ideas, propaganda,
+                            authoritarianism and the consequences
+                            of political power.
+                        </p>
+
+                        <p>
+                            My interest in these historical figures
+                            is analytical and does not imply
+                            ideological endorsement.
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Questions Beyond the Known</h3>
+
+                        <p>
+                            The possibility of extraterrestrial
+                            life, parallel universes, time travel
+                            and the mysteries of the cosmos
+                            deeply fascinates me.
+                        </p>
+
+                        <p>
+                            I also enjoy examining historical
+                            secret societies such as the Illuminati,
+                            distinguishing documented history
+                            from speculation and popular theories.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+
+        <section class="section alternate" id="skills">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Skills & Capabilities
+                        </p>
+
+                        <h2>
+                            A foundation for
+                            <em>growth.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        My academic, technical and professional
+                        skills, alongside areas I am currently
+                        developing.
+                    </p>
+
+                </div>
+
+                <div id="skill-grid" class="skill-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ORIGINAL WRITING -->
+
+        <section class="section writing" id="writing">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Original Writing
+                        </p>
+
+                        <h2>
+                            Stories with
+                            <em>purpose.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        My creative writing reflects my interest
+                        in social inequality, human experiences
+                        and the struggle for dignity.
+                    </p>
+
+                </div>
+
+                <article class="novella">
+
+                    <div class="novella-cover"
+                         aria-label="Typographic artwork for Daag">
+
+                        <small>A NOVELLA</small>
+
+                        <div>DAAG</div>
+
+                        <span>Adarsh Sinha</span>
+
+                    </div>
+
+                    <div class="novella-body">
+
+                        <p class="eyebrow">
+                            Completed · Unpublished
+                        </p>
+
+                        <h3>Daag</h3>
+
+                        <p class="lead">
+
+                            A novella exploring the struggles
+                            of women in a society shaped by
+                            discrimination, inequality and patriarchy.
+
+                        </p>
+
+                        <p>
+
+                            Through social fiction, the work
+                            examines the challenges women face,
+                            the burden of social expectations,
+                            gender-based discrimination and
+                            their struggle for dignity,
+                            independence and identity.
+
+                        </p>
+
+                        <div class="chips">
+
+                            <span>Social Fiction</span>
+
+                            <span>Gender Discrimination</span>
+
+                            <span>Patriarchy</span>
+
+                            <span>Women's Struggles</span>
+
+                            <span>Social Inequality</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section class="section alternate" id="projects">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Projects & Portfolio
+                        </p>
+
+                        <h2>
+                            Ideas into
+                            <em>practice.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        A collection of personal projects,
+                        academic interests and areas of
+                        future exploration.
+                    </p>
+
+                </div>
+
+                <div id="project-grid"
+                     class="project-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- PERSONAL PHILOSOPHY -->
+
+        <section class="philosophy" id="reflections">
+
+            <div class="wrap quote">
+
+                <p class="eyebrow">
+                    My Philosophy
+                </p>
+
+                <div class="quote-mark" aria-hidden="true">
+                    “
+                </div>
+
+                <blockquote>
+
+                    Learning is not merely about collecting
+                    information; it is about questioning,
+                    understanding, and developing the ability
+                    to think independently.
+
+                </blockquote>
+
+                <p class="quote-credit">
+                    — Adarsh Sinha
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PERSONAL REFLECTIONS -->
+
+        <section class="section">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Personal Reflections
+                        </p>
+
+                        <h2>
+                            Questions worth
+                            <em>asking.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Personal interpretations of literature,
+                        philosophy, politics and human existence.
+                    </p>
+
+                </div>
+
+                <div class="reflections">
+
+                    <article>
+
+                        <div class="reflection-kind">
+                            Literary Reflection
+                        </div>
+
+                        <h3>
+                            Waiting for Godot:
+                            The Human Condition
+                        </h3>
+
+                        <p>
+
+                            What fascinates me about
+                            <em>Waiting for Godot</em>
+                            is its resemblance to human life.
+
+                            In one way or another, we are all
+                            waiting for something.
+
+                            Some wait for their beloved,
+                            others wait for employment,
+                            success, happiness or a better future.
+
+                            To me, Godot represents the endless
+                            expectations that keep human
+                            existence moving forward.
+
+                            Perhaps we spend so much of our
+                            lives waiting for something to happen
+                            that we sometimes forget to live
+                            in the present.
+
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <div class="reflection-kind">
+                            Philosophical Reflection
+                        </div>
+
+                        <h3>
+                            Mortality:
+                            The Destiny We Share
+                        </h3>
+
+                        <blockquote>
+
+                            Death is the inevitable destiny
+                            of every human being.
+
+                            Whether rich or poor,
+                            powerful or powerless,
+                            no one can escape mortality.
+
+                            In the end, death makes us all equal.
+
+                        </blockquote>
+
+                    </article>
+
+                    <article>
+
+                        <div class="reflection-kind">
+                            Political Reflection
+                        </div>
+
+                        <h3>
+                            Democracy:
+                            The Ideal and the Reality
+                        </h3>
+
+                        <p>
+
+                            Abraham Lincoln's ideal of government
+                            of the people, by the people,
+                            and for the people invites a question.
+
+                            In practice, I believe democracy
+                            can become a system in which leaders
+                            elected by the people serve their
+                            own interests, manipulate public
+                            opinion and exercise power over
+                            the very people who elected them.
+
+                            This contradiction raises fundamental
+                            questions about political accountability,
+                            public awareness and the relationship
+                            between power and responsibility.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FAVOURITE BOOKS -->
+
+        <section class="section alternate" id="reading">
+
+            <div class="wrap">
+
+                <div class="section-head">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Personal Reading Shelf
+                        </p>
+
+                        <h2>
+                            Words that
+                            <em>stay with me.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+
+                        <em>Waiting for Godot</em>
+                        is my favourite literary work,
+                        and T. S. Eliot is my favourite author.
+
+                    </p>
+
+                </div>
+
+                <div id="reading-grid"
+                     class="book-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- FUTURE ASPIRATIONS -->
+
+        <section class="section" id="goals">
+
+            <div class="wrap split">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Future Aspirations
+                    </p>
+
+                    <h2>
+                        Ambition with
+                        <em>purpose.</em>
+                    </h2>
+
+                    <p>
+
+                        My long-term ambitions connect education,
+                        scholarship, intellectual independence
+                        and a secure, fulfilling professional life.
+
+                    </p>
+
+                </div>
+
+                <div class="goals">
+
+                    <article>
+
+                        <h3>Academic Research & PhD</h3>
+
+                        <p>
+                            Pursue advanced academic research
+                            and a PhD in English Literature,
+                            with additional interests in Women's
+                            Studies and Library Science.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Higher Education & Teaching</h3>
+
+                        <p>
+                            Develop myself as an English Literature
+                            scholar, educator and aspiring
+                            Assistant Professor.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Legal Studies</h3>
+
+                        <p>
+                            Pursue an LLB to develop a deeper
+                            understanding of law, justice,
+                            rights and society.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Library and Information Science</h3>
+
+                        <p>
+                            Explore BLIS and develop an
+                            understanding of information management,
+                            documentation and knowledge organisation.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Technology & Programming</h3>
+
+                        <p>
+                            Develop programming skills and
+                            explore the relationship between
+                            technology, literature and education.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Educational Content Creation</h3>
+
+                        <p>
+                            Create accessible educational resources
+                            and communicate academic ideas
+                            to a wider audience.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Government Service</h3>
+
+                        <p>
+                            Work towards a stable government
+                            career, financial independence
+                            and a comfortable life.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PERSONAL INTERESTS -->
+
+        <section class="section alternate" id="personal">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Beyond the Classroom
+                </p>
+
+                <h2>
+                    What I
+                    <em>enjoy.</em>
+                </h2>
+
+                <div class="personal-grid">
+
+                    <article>
+
+                        <h3>Music</h3>
+
+                        <p>
+                            Mohammed Rafi,
+                            Lata Mangeshkar,
+                            Asha Bhosle
+                            and Kishore Kumar.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Film & Television</h3>
+
+                        <p>
+                            <em>Salaam Bombay!</em>,
+                            <em>Money Heist</em>
+                            and <em>Panchayat</em>.
+                        </p>
+
+                        <p class="personal-note">
+                            Favourite actors include Manoj Bajpayee,
+                            Pankaj Tripathi, Naseeruddin Shah
+                            and Amitabh Bachchan.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Travel & Nature</h3>
+
+                        <p>
+                            Scotland and Berlin are destinations
+                            I would love to explore.
+
+                            I appreciate nature, peaceful
+                            landscapes and the quiet beauty
+                            of the natural world.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Favourite Food</h3>
+
+                        <p>
+                            Samosa, Manchurian,
+                            chicken and mutton.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Personal Outlook</h3>
+
+                        <p>
+                            An introvert at heart, drawn
+                            to reflection, independent thinking
+                            and continuous learning.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Identity</h3>
+
+                        <p>
+                            Indian, based in Gaya Ji,
+                            Bihar, India.
+                            Also known as Ronnie.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+
+        <section class="section contact" id="contact">
+
+            <div class="wrap split">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Contact
+                    </p>
+
+                    <h2>
+                        Let's exchange
+                        <em>ideas.</em>
+                    </h2>
+
+                    <p>
+
+                        Open to meaningful conversations about
+                        literature, philosophy, education,
+                        research, technology and professional
+                        opportunities.
+
+                    </p>
+
+                    <div id="contact-links"
+                         class="contact-links"></div>
+
+                </div>
+
+                <form id="contact-form"
+                      class="contact-form">
+
+                    <h3>Send a Message</h3>
+
+                    <label for="sender-name">
+                        Your Name
+                    </label>
+
+                    <input
+                        id="sender-name"
+                        name="name"
+                        type="text"
+                        required
+                        maxlength="100"
+                        autocomplete="name"
+                        placeholder="Full name">
+
+                    <label for="sender-email">
+                        Email Address
+                    </label>
+
+                    <input
+                        id="sender-email"
+                        type="email"
+                        name="email"
+                        required
+                        maxlength="150"
+                        autocomplete="email"
+                        placeholder="you@example.com">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required
+                        minlength="10"
+                        maxlength="2000"
+                        placeholder="Write your message here..."></textarea>
+
+                    <button type="submit"
+                            class="btn primary">
+
+                        Compose Email
+
+                    </button>
+
+                    <p class="form-note">
+                        Your email application will open
+                        to send this message.
+                    </p>
+
+                    <p class="form-note"
+                       id="form-status"
+                       role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
 
     </main>
 
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="wrap footer">
+
+            <div>
+
+                <strong>Adarsh Sinha</strong>
+
+                <p>
+                    “Curious Mind. Independent Thinker.”
+                </p>
+
+            </div>
+
+            <div class="footer-right">
+
+                <a href="#top">Back to Top</a>
+
+                <span>
+                    © 2026 Adarsh Sinha.
+                    All Rights Reserved.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
 </body>
+
 </html>
