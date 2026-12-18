@@ -1,1 +1,146 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Edit local profile preview</title><link rel="stylesheet" href="style.css"><script src="profile.js" defer></script><script src="editor.js" defer></script></head><body><main class="wrap editor"><p class="eyebrow">Profile settings</p><h1 style="font-size:clamp(36px,7vw,64px);line-height:1.12">Edit your <em>local preview.</em></h1><p>These edits are stored on this device only and are visible only in preview mode. They do not alter the public site or its CV. Export your profile JSON and send it to me when you want to publish your updates.</p><form id="editor"><div id="fields"></div><div class="actions"><button type="submit" class="btn primary">Save &amp; preview</button><button type="button" class="btn outline" id="export">Export JSON</button><button type="button" class="btn plain" id="reset">Reset local edits</button><a class="btn plain" href="index.html">Public portfolio</a></div></form><p id="status" role="status"></p></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Profile Editor | Adarsh Sinha</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="profile.js" defer></script>
+    <script src="editor.js" defer></script>
+
+    <style>
+        .editor-heading {
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .editor-description {
+            color: #b4b4a9;
+            max-width: 650px;
+            margin-bottom: 35px;
+        }
+
+        .editor fieldset {
+            background: #191a17;
+            border: 1px solid #453c2b;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 28px;
+        }
+
+        .editor legend {
+            color: #cdb17c;
+            font-size: 18px;
+            padding: 0 12px;
+        }
+
+        .editor input,
+        .editor textarea {
+            border-radius: 5px;
+            transition: border-color 0.3s ease;
+        }
+
+        .editor input:focus,
+        .editor textarea:focus {
+            border-color: #cdb17c;
+        }
+
+        .editor .actions {
+            border-top: 1px solid #453c2b;
+            padding: 18px;
+            background: #111210;
+            gap: 12px;
+        }
+
+        #status {
+            color: #cdb17c;
+            margin-top: 18px;
+        }
+
+        .editor-footer {
+            text-align: center;
+            margin-top: 45px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        @media (max-width: 600px) {
+            .editor .actions {
+                position: static;
+                flex-direction: column;
+            }
+
+            .editor .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="wrap editor">
+
+        <p class="eyebrow">
+            Adarsh Sinha
+        </p>
+
+        <h1 class="editor-heading">
+            Portfolio <em>Editor</em>
+        </h1>
+
+        <p class="editor-description">
+            Manage your academic profile, education,
+            skills, projects and contact information.
+            Changes are saved locally for preview.
+        </p>
+
+        <form id="editor">
+
+            <div id="fields"></div>
+
+            <div class="actions">
+
+                <button type="submit"
+                        class="btn primary">
+                    Save &amp; Preview
+                </button>
+
+                <button type="button"
+                        class="btn outline"
+                        id="export">
+                    Export Profile
+                </button>
+
+                <button type="button"
+                        class="btn plain"
+                        id="reset">
+                    Reset Changes
+                </button>
+
+                <a class="btn plain"
+                   href="index.html">
+                    View Portfolio
+                </a>
+
+            </div>
+
+        </form>
+
+        <p id="status" role="status"></p>
+
+        <footer class="editor-footer">
+            © 2026 Adarsh Sinha. All Rights Reserved.
+        </footer>
+
+    </main>
+
+</body>
+</html>
